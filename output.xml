@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.10.11 on win32)" generated="2026-03-10T14:23:22.015419" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\DESAFIO-QA-BEEDOO-2026\automation\tests\tests.robot">
+<test id="s1-t1" name="Cenário 4 -Exclusão de curso" line="35">
+<kw name="abrir site" owner="main" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:22.254266" level="INFO">Opening browser 'chrome' to base url 'https://creative-sherbet-a51eac.netlify.app/'.</msg>
+<arg>https://creative-sherbet-a51eac.netlify.app/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-10T14:23:22.254266" elapsed="1.592795"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-10T14:23:23.848056" elapsed="0.043010"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:23:22.254266" elapsed="1.636800"/>
+</kw>
+<kw name="Dado que o usuário acessa a página de lista de cursos" owner="main" source_name="Dado que ${keyword}">
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="o usuário acessa a página de lista de cursos" owner="tests">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CADASTRO_CURSO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T14:23:23.921588" elapsed="0.077300"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:23.999890" level="INFO">Clicking element '//a[2]//span[2]'.</msg>
+<arg>${CADASTRO_CURSO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:23.998888" elapsed="0.134314"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${NOME_CURSO}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.133202" elapsed="0.051023"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.185583" level="INFO">Typing text 'Curso de Teste' into text field '//input[@aria-label="Nome do curso"]'.</msg>
+<arg>${NOME_CURSO}</arg>
+<arg>Curso de Teste</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.185583" elapsed="0.098374"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.283957" level="INFO">Typing text 'Descrição do curso de teste' into text field '//textarea[@aria-label="Descrição do curso"]'.</msg>
+<arg>${DESCRICAO_CURSO}</arg>
+<arg>Descrição do curso de teste</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.283957" elapsed="0.082423"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.367384" level="INFO">Typing text 'Instrutor de Teste' into text field '//input[@aria-label="Instrutor"]'.</msg>
+<arg>${INSTRUTOR}</arg>
+<arg>Instrutor de Teste</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.366380" elapsed="0.088528"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.454908" level="INFO">Typing text 'https://example.com/curso-de-teste' into text field '//input[@aria-label="Url da imagem de capa"]'.</msg>
+<arg>${URL_CURSO}</arg>
+<arg>https://example.com/curso-de-teste</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.454908" elapsed="0.092278"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.556858" level="INFO">Typing text '20032026' into text field '//input[@aria-label="Data de início"]'.</msg>
+<arg>${DATA_INICIAL}</arg>
+<arg>20032026</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.556858" elapsed="0.097531"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.654389" level="INFO">Typing text '20042026' into text field '//input[@aria-label="Data de fim"]'.</msg>
+<arg>${DATA_FINAL}</arg>
+<arg>20042026</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.654389" elapsed="0.070935"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.733352" level="INFO">Typing text '30' into text field '//input[@aria-label="Número de vagas"]'.</msg>
+<arg>${NUMERO_VAGAS}</arg>
+<arg>30</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.725324" elapsed="0.081433"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.806757" level="INFO">Clicking element '//div[@class='q-field__append q-field__marginal row no-wrap items-center q-anchor--skip']'.</msg>
+<arg>${TIPO_CURSO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.806757" elapsed="0.083420"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>xpath=//*[text()='Presencial']</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.890177" elapsed="0.023106"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.913283" level="INFO">Clicking element 'xpath=//*[text()='Presencial']'.</msg>
+<arg>xpath=//*[text()='Presencial']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.913283" elapsed="0.075202"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:24.988485" level="INFO">Typing text 'Rua de Teste, 123' into text field '//input[@aria-label="Endereço"]'.</msg>
+<arg>${ENDERECO}</arg>
+<arg>Rua de Teste, 123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:24.988485" elapsed="0.081882"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:25.070367" level="INFO">Clicking element '//button[@type='button']//span[@class='q-btn__content text-center col items-center q-anchor--skip justify-center row']'.</msg>
+<arg>${BTN_CADASTRAR_CURSO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.070367" elapsed="0.070407"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Curso cadastrado com sucesso!</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.140774" elapsed="0.023980"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LISTA_CURSOS}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.164754" elapsed="0.034793"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:25.200526" level="INFO">Clicking element '//span[contains(text(),'Listar cursos')]'.</msg>
+<arg>${LISTA_CURSOS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.200178" elapsed="0.072094"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:23:23.921588" elapsed="1.350684"/>
+</kw>
+<arg>${keyword}</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="PASS" start="2026-03-10T14:23:23.920584" elapsed="1.351688"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:23:23.920584" elapsed="1.351688"/>
+</kw>
+<kw name="Quando o usuário clica no botão Excluir Curso para um curso cadastrado" owner="main" source_name="Quando ${keyword}">
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="o usuário clica no botão Excluir Curso para um curso cadastrado" owner="tests">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Excluir curso</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.275562" elapsed="0.011477"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:23:25.287039" level="INFO">Clicking element '(//span[contains(text(),'Excluir curso')])[1]'.</msg>
+<arg>${EXCLUIR_CURSO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.287039" elapsed="0.050625"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:23:25.274521" elapsed="0.064143"/>
+</kw>
+<arg>${keyword}</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.272272" elapsed="0.066392"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:23:25.272272" elapsed="0.066392"/>
+</kw>
+<kw name="Então o sistema deve exibir uma mensagem de confirmação de exclusão" owner="main" source_name="Então ${keyword}">
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="o sistema deve exibir uma mensagem de confirmação de exclusão" owner="tests">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Curso excluído com sucesso!</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.340684" elapsed="0.218620"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-10T14:24:25.569947" level="INFO">Slept 1 minute.</msg>
+<arg>60s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.559304" elapsed="60.010643"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:23:25.339688" elapsed="60.230259"/>
+</kw>
+<arg>${keyword}</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="PASS" start="2026-03-10T14:23:25.339688" elapsed="60.230259"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:23:25.338664" elapsed="60.231283"/>
+</kw>
+<kw name="E o curso deve ser removido da lista de cursos cadastrados" owner="main" source_name="E ${keyword}">
+<kw name="Run Keyword" owner="BuiltIn">
+<kw name="o curso deve ser removido da lista de cursos cadastrados" owner="tests">
+<kw name="Wait Until Page Does Not Contain" owner="SeleniumLibrary">
+<msg time="2026-03-10T14:24:30.859382" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-20.png"&gt;&lt;img src="selenium-screenshot-20.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-10T14:24:30.859382" level="FAIL">Text 'Curso de Teste' did not disappear in 5 seconds.</msg>
+<arg>Curso de Teste</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until ``text`` disappears from the current page.</doc>
+<status status="FAIL" start="2026-03-10T14:24:25.569947" elapsed="5.289435">Text 'Curso de Teste' did not disappear in 5 seconds.</status>
+</kw>
+<status status="FAIL" start="2026-03-10T14:24:25.569947" elapsed="5.289435">Text 'Curso de Teste' did not disappear in 5 seconds.</status>
+</kw>
+<arg>${keyword}</arg>
+<doc>Executes the given keyword with the given arguments.</doc>
+<status status="FAIL" start="2026-03-10T14:24:25.569947" elapsed="5.289435">Text 'Curso de Teste' did not disappear in 5 seconds.</status>
+</kw>
+<status status="FAIL" start="2026-03-10T14:24:25.569947" elapsed="5.289435">Text 'Curso de Teste' did not disappear in 5 seconds.</status>
+</kw>
+<kw name="fechar navegador" owner="main" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-10T14:24:32.860348" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-10T14:24:30.859382" elapsed="2.000966"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-03-10T14:24:32.861347" elapsed="2.181045"/>
+</kw>
+<status status="PASS" start="2026-03-10T14:24:30.859382" elapsed="4.183010"/>
+</kw>
+<tag>exclusao</tag>
+<status status="FAIL" start="2026-03-10T14:23:22.254266" elapsed="72.788126">Text 'Curso de Teste' did not disappear in 5 seconds.</status>
+</test>
+<status status="FAIL" start="2026-03-10T14:23:22.029190" elapsed="73.014220"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">exclusao</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="1" skip="0">Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
